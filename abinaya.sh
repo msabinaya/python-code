@@ -1,1 +1,2 @@
-"Hello from Abinaya Shell!"' 
+#!/bin/bash
+echo "Hello from Abinaya Shell!"
